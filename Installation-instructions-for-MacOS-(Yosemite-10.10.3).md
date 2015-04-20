@@ -20,9 +20,13 @@ If you find out that you are using a python version from another location (e.g. 
 
 ### 3.1) Qt4
 
+We install Qt4 from source.
+
 Download and install  qt-opensource-mac-4.8.6-1.dmg from the following link: [http://download.qt.io/official_releases/qt/4.8/4.8.6/](http://download.qt.io/official_releases/qt/4.8/4.8.6/)
 
 ### 3.2) sip
+
+We install sip from source.
 
 Go to the webpage [http://www.riverbankcomputing.com/software/sip/download](http://www.riverbankcomputing.com/software/sip/download) and download _sip-4.16.7.tar.gz_.
 
@@ -36,6 +40,8 @@ Untar, compile and install it:
 
 ### 3.3) PyQt4
 
+We install PyQt4 from source.
+
 Go to the webpage [http://www.riverbankcomputing.com/software/pyqt/download](http://www.riverbankcomputing.com/software/pyqt/download) and download _PyQt-mac-gpl-4.11.3.tar.gz_.
 
 Untar, compile and install it:
@@ -48,12 +54,9 @@ Untar, compile and install it:
 
 ### 3.4) Other python packages
 
-Using pip makes things easier:
+We will install the other packages with the program _pip_:
 
     sudo easy_install pip
-
-Now we install the packages by:
-
     sudo pip install numpy
     sudo pip install matplotlib
     sudo pip install h5py
