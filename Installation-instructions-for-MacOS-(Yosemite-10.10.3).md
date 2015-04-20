@@ -50,6 +50,8 @@ Using pip makes things easier:
 
     sudo easy_install pip
 
+Now we install the packages by:
+
     sudo pip install numpy
     sudo pip install matplotlib
     sudo pip install h5py
