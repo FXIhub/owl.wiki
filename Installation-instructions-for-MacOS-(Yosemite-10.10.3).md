@@ -1,4 +1,4 @@
-# Installation instructions for MacOS (Yosemite 10.10.3)
+# Install dependencies
 
 ## 1) Install XCode
 
@@ -59,7 +59,7 @@ Now we install the packages by:
     sudo pip install PyOpenGL
 
 
-## 4) Download and install Owl
+# Install Owl
 
     cd directory/where/you/want/to/install/owl/
     git clone https://github.com/FilipeMaia/owl.git
@@ -67,7 +67,7 @@ Now we install the packages by:
     sudo python setup.py
 
 
-## 5) Test your installation
+# Test installation
 
 You should now be able to start Owl by
 
