@@ -1,6 +1,7 @@
 Welcome to the owl wiki!
 
-Installation
+Installation instructions
 
-MacOS (Yosemite 10.10.3)
+MacOS (Yosemite 10.10.3)[Installation instructions for Linux (Ubuntu 14.04)](Installation instructions for Linux (Ubuntu 14.04))
+
 Linux (Ubuntu 14.04)
