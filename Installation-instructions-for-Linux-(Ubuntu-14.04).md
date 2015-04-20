@@ -1,4 +1,4 @@
-# Installation instructions for Linux (Ubuntu 14.04)
+# Install dependencies
 
 ## 1) Install PyQt4 and its dependencies:
 
@@ -18,15 +18,14 @@ Now we install the packages by:
     sudo pip install pyqtgraph
     sudo pip install PyOpenGL
 
-## 3) Download and install Owl
+# Install Owl
 
     cd directory/where/you/want/to/install/owl/
     git clone https://github.com/FilipeMaia/owl.git
     cd owl
     sudo python setup.py
 
-
-## 4) Test your installation
+# Test installation
 
 You should now be able to start Owl by
 
