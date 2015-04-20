@@ -1,4 +1,4 @@
-# Install dependencies
+# A) Install dependencies
 
 ## 1) Install PyQt4 and its dependencies:
 
@@ -18,14 +18,14 @@ Now we install the packages by:
     sudo pip install pyqtgraph
     sudo pip install PyOpenGL
 
-# Install Owl
+# B) Install Owl
 
     cd directory/where/you/want/to/install/owl/
     git clone https://github.com/FilipeMaia/owl.git
     cd owl
     sudo python setup.py
 
-# Test installation
+# C) Test installation
 
 You should now be able to start Owl by
 
