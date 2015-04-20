@@ -1,12 +1,8 @@
 # Installation instructions for MacOS (Yosemite 10.10.3)
 
-The hash tag marks lines that should be executed in a bash shell. Please get back to me if you run into trouble.
-
-
 ## 1) Install XCode (free)
 
     xcode-select --install
-
 
 ## 2) Make sure your active python version is the system python (NO brewed python version for example!)
 
@@ -17,7 +13,6 @@ This should give something like:
 -rwxr-xr-x  2 root  wheel    57K Sep 10  2014 /usr/bin/python
 
 If you find out that you are using a python version from another location (e.g. /usr/local/bin/python) uninstall it and make sure you remove all traces.
-
 
 ## 3) Installation of dependencies:
 
@@ -48,13 +43,13 @@ Untar, compile and install it:
 ### 3.4) Other python packages
 
 Using pip makes things easier:
-    easy_install pip
+    sudo easy_install pip
 
-    pip install numpy
-    pip install matplotlib
-    pip install h5py
-    pip install pyqtgraph
-    pip install PyOpenGL
+    sudo pip install numpy
+    sudo pip install matplotlib
+    sudo pip install h5py
+    sudo pip install pyqtgraph
+    sudo pip install PyOpenGL
 
 
 ## 4) Download and install Owl
