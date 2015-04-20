@@ -18,6 +18,8 @@ If you find out that you are using a python version from another location (e.g. 
 
 ## 3) Installation of dependencies:
 
+### 3.1) Qt4
+
 Download and install  qt-opensource-mac-4.8.6-1.dmg from the following link: [http://download.qt.io/official_releases/qt/4.8/4.8.6/](http://download.qt.io/official_releases/qt/4.8/4.8.6/)
 
 ### 3.2) sip
