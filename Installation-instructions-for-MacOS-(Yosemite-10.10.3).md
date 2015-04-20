@@ -67,6 +67,8 @@ Now we install the packages by:
     sudo python setup.py
 
 
-## 5) You should now be able to start Owl by
+## 5) Test your installation
+
+You should now be able to start Owl by
 
     owl path/to/cxi/file.cxi
