@@ -4,7 +4,9 @@
 
     xcode-select --install
 
-## 2) Make sure your active python version is the system python (NO brewed python version for example!)
+## 2) Deactivate non-system provided python version(s)
+
+Make sure your active python version is the one that the system provides (not a brewed python version for example!):
 
     ls -l `which python`
 
