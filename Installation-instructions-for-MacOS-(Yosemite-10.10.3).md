@@ -23,6 +23,7 @@ Download and install  qt-opensource-mac-4.8.6-1.dmg from the following link: [ht
 Go to the webpage [http://www.riverbankcomputing.com/software/sip/download](http://www.riverbankcomputing.com/software/sip/download) and download _sip-4.16.7.tar.gz_.
 
 Untar, compile and install it:
+
     tar xvzf sip-4.16.7.tar.gz
     cd sip-4.16.7
     python configure.py
@@ -34,6 +35,7 @@ Untar, compile and install it:
 Go to the webpage [http://www.riverbankcomputing.com/software/pyqt/download](http://www.riverbankcomputing.com/software/pyqt/download) and download _PyQt-mac-gpl-4.11.3.tar.gz_.
 
 Untar, compile and install it:
+
     tar xvzf PyQt-mac-gpl-4.11.3.tar.gz
     cd PyQt-mac-gpl-4.11.3
     python configure.py
@@ -43,6 +45,7 @@ Untar, compile and install it:
 ### 3.4) Other python packages
 
 Using pip makes things easier:
+
     sudo easy_install pip
 
     sudo pip install numpy
