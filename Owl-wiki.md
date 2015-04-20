@@ -1,6 +1,4 @@
-Welcome to the owl wiki!
-
-Installation instructions
+# Installation
 
 * [MacOS (Yosemite 10.10.3)](Installation instructions for MacOS (Yosemite 10.10.3))
 
