@@ -65,4 +65,4 @@ Using pip makes things easier:
 
 ## 5) You should now be able to start Owl by
 
-    owl
+    owl path/to/cxi/file.cxi
