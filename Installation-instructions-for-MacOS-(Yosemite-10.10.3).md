@@ -4,7 +4,7 @@
 
     xcode-select --install
 
-## 2) Deactivate non-system provided python version(s)
+## 2) Remove foreign python version(s) on your system
 
 Make sure your active python version is the one that the system provides (not a brewed python version for example!):
 
